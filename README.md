@@ -1,4 +1,4 @@
-# Glass Launcher
+# GlazeDock
 
 A compact and lightweight launcher for Windows written in pure C++ (Win32 API, Direct2D, DirectComposition, DirectWrite) with no third-party dependencies.
 
