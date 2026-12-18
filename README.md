@@ -75,7 +75,7 @@ Press your hotkey (or move your cursor into a hot screen corner), and a transluc
 2. Left-click the **GlazeDock** tray icon or press the default shortcut `Ctrl + Alt + Shift + Space`, then `L` to open the bar.
 3. Right-click the tray icon and choose **Settings** to customize shortcuts, appearance, and screenshot options.
 
-### Microsoft Store / MSIX Package
+### Microsoft Store / MSIX Package (CAN'T NOW!)
 The repository also includes the manifest and build scripts to package GlazeDock as an `.msix` for Microsoft Store distribution or local sideloading:
 - `build.bat` compiles `GlazeDock.exe` (requires Visual Studio Build Tools with C++ desktop development and Windows SDK with C++/WinRT).
 - `make-msix.bat` packages `GlazeDock.msix` after filling in your publisher details in `Package/AppxManifest.xml`.
